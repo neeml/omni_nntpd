@@ -41,7 +41,7 @@
         mixFodDeps = beamPackages.fetchMixDeps {
           inherit pname src version;
 
-          hash = "sha256-uzctCJiPAyYYZhw0ZZmUtKfGAVdtq8zxYmJOXefymRU=";
+          hash = "sha256-6HuPqRD6gRC7Q24TvkPQos3Vnj551lOATxKDCBeX9Xs=";
         };
 
         passthru = {
